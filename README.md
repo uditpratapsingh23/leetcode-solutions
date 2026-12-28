@@ -81,6 +81,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0162-find-peak-element](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
@@ -133,6 +134,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0162-find-peak-element](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0162-find-peak-element/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
