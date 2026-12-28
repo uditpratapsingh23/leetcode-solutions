@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
+| [0168-excel-sheet-column-title](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
@@ -41,6 +42,7 @@
 | ------- | ------- |
 | [0006-zigzag-conversion](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0006-zigzag-conversion/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0168-excel-sheet-column-title](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0520-detect-capital](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0520-detect-capital/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
