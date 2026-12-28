@@ -31,6 +31,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [3894-traffic-signal-color](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -48,4 +49,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 <!---LeetCode Topics End-->
