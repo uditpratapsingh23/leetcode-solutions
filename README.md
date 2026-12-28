@@ -10,6 +10,7 @@
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [0509-fibonacci-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3894-traffic-signal-color](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
@@ -125,6 +126,7 @@
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
+| [0509-fibonacci-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -141,4 +143,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
