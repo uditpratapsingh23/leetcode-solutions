@@ -37,6 +37,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0006-zigzag-conversion](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0006-zigzag-conversion/) | Medium |
+| [0008-string-to-integer-atoi](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0520-detect-capital](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0520-detect-capital/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
