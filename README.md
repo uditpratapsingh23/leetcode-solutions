@@ -6,12 +6,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3894-traffic-signal-color](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
