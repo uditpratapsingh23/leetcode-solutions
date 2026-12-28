@@ -50,11 +50,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0100-same-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Two Pointers
@@ -95,11 +97,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0100-same-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0100-same-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
