@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
+| [0171-excel-sheet-column-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
@@ -40,6 +41,7 @@
 | ------- | ------- |
 | [0006-zigzag-conversion](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0006-zigzag-conversion/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0171-excel-sheet-column-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0520-detect-capital](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0520-detect-capital/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
