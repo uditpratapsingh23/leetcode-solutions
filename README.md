@@ -5,6 +5,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
@@ -55,6 +56,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -63,6 +65,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
