@@ -35,6 +35,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0520-detect-capital](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0520-detect-capital/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [3894-traffic-signal-color](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
