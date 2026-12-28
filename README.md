@@ -86,6 +86,7 @@
 | [0162-find-peak-element](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -144,6 +145,7 @@
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
