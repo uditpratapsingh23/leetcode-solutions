@@ -48,6 +48,7 @@
 | [0171-excel-sheet-column-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0520-detect-capital](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0520-detect-capital/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0796-rotate-string](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0796-rotate-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [3894-traffic-signal-color](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
@@ -167,4 +168,8 @@
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0796-rotate-string](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0796-rotate-string/) | Easy |
 <!---LeetCode Topics End-->
