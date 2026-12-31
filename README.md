@@ -17,12 +17,14 @@
 | [0342-power-of-four](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [1025-divisor-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1025-divisor-game/) | Easy |
 | [3894-traffic-signal-color](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [1025-divisor-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1025-divisor-game/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -31,6 +33,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1025-divisor-game/) | Easy |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +42,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1025-divisor-game/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -166,6 +170,7 @@
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
+| [1025-divisor-game](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1025-divisor-game/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
