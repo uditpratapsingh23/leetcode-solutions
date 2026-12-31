@@ -78,6 +78,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
@@ -89,6 +90,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0088-merge-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0162-find-peak-element](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
@@ -157,6 +159,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
