@@ -85,11 +85,13 @@
 | [0027-remove-element](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
+| [0455-assign-cookies](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0455-assign-cookies](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -100,6 +102,7 @@
 | [0162-find-peak-element](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0189-rotate-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0204-count-primes/) | Medium |
+| [0455-assign-cookies](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 ## Enumeration
@@ -166,6 +169,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0455-assign-cookies](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -182,4 +186,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0796-rotate-string/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->
