@@ -54,6 +54,7 @@
 | [0680-valid-palindrome-ii](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0796-rotate-string](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0796-rotate-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3894-traffic-signal-color](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -190,4 +191,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/0455-assign-cookies/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/uditpratapsingh23/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
